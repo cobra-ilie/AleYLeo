@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Imagen referencial de la categoría Madera. Se puede reemplazar por una foto real con el mismo nombre. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp" android:height="200dp"
+    android:viewportWidth="200" android:viewportHeight="200">
+    <path android:fillColor="#8C5A3C" android:pathData="M0,0h200v200h-200z" />
+    <path android:fillColor="#FBF5EC" android:pathData="M100,30m-22,0a22,28 0,1 1,44 0a22,28 0,1 1,-44 0" />
+    <path android:fillColor="#FBF5EC" android:pathData="M94,55h12v115h-12z" />
+    <path android:fillColor="#FBF5EC" android:pathData="M90,165h20v8h-20z" />
+</vector>

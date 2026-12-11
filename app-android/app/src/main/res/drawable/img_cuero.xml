@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Imagen referencial de la categoría Cuero. Se puede reemplazar por una foto real con el mismo nombre. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp" android:height="200dp"
+    android:viewportWidth="200" android:viewportHeight="200">
+    <path android:fillColor="#5B3A29" android:pathData="M0,0h200v200h-200z" />
+    <path android:fillColor="#FBF5EC" android:pathData="M45,80h110v80h-110z" />
+    <path android:strokeColor="#FBF5EC" android:strokeWidth="8" android:fillColor="#00000000" android:pathData="M75,80c0,-35 50,-35 50,0" />
+    <path android:fillColor="#E0A458" android:pathData="M92,105h16v14h-16z" />
+</vector>

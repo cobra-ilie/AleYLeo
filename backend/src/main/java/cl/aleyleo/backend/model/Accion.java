@@ -1,0 +1,26 @@
+package cl.aleyleo.backend.model;
+
+// Acciones que quedan registradas en la tabla actividad.
+public enum Accion {
+    REGISTRO,
+    LOGIN_EXITOSO,
+    LOGIN_FALLIDO,
+    LOGOUT,
+    EDITAR_PERFIL,
+    CAMBIO_CLAVE,
+    AGREGAR_FAVORITO,
+    QUITAR_FAVORITO,
+    CARRO_AGREGAR,
+    CARRO_CAMBIAR_CANTIDAD,
+    CARRO_QUITAR,
+    CARRO_VACIAR,
+    COMPRA,
+    CAMBIO_ESTADO_PEDIDO,
+    CREAR_PRODUCTO,
+    EDITAR_PRODUCTO,
+    ELIMINAR_PRODUCTO,
+    SUBIR_FOTO_PRODUCTO,
+    CREAR_CATEGORIA,
+    EDITAR_CATEGORIA,
+    ELIMINAR_CATEGORIA
+}

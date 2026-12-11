@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Imagen referencial de la categoría Cerámica. Se puede reemplazar por una foto real con el mismo nombre. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp" android:height="200dp"
+    android:viewportWidth="200" android:viewportHeight="200">
+    <path android:fillColor="#B5523B" android:pathData="M0,0h200v200h-200z" />
+    <path android:fillColor="#FBF5EC" android:pathData="M82,50h36v10c0,4 -4,6 -4,9c0,6 20,12 20,36c0,20 -16,32 -34,32s-34,-12 -34,-32c0,-24 20,-30 20,-36c0,-3 -4,-5 -4,-9z" />
+    <path android:fillColor="#B5523B" android:pathData="M70,100h60v5h-60z" />
+    <path android:fillColor="#B5523B" android:pathData="M74,112h52v4h-52z" />
+</vector>

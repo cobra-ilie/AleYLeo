@@ -1,0 +1,21 @@
+# Android
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Backend (Maven)
+target/
+uploads/
+
+# Llaves de firma: NUNCA se suben al repositorio
+*.jks
+*.keystore
+
+# Sistema
+.DS_Store
+Thumbs.db
